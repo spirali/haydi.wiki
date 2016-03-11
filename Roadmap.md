@@ -8,4 +8,5 @@
 * Documentation
   * Tutorial
 * Travis
+* Fix random number initialization
 
